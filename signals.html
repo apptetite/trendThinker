@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Signals Radar — TrendThinker</title>
+    <meta
+      name="description"
+      content="Filter and inspect live TrendThinker signals across AI & Compute, Consumer Culture, Work & Commerce, and Climate & Grid."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="TrendThinker Home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+              <path d="M3 17L9 11L13 15L21 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+              <circle cx="21" cy="7" r="2.2" fill="#d94e28" />
+            </svg>
+          </span>
+          <span>TrendThinker</span>
+        </a>
+
+        <nav class="nav-links" data-nav-links aria-label="Primary">
+          <a href="index.html">Overview</a>
+          <a href="signals.html" aria-current="page">Signals Radar</a>
+          <a href="briefings.html">Briefings</a>
+          <a href="methodology.html">Methodology</a>
+        </nav>
+
+        <div class="header-actions">
+          <a class="btn btn-primary" href="index.html#subscribe">Get Briefings</a>
+          <button
+            class="mobile-toggle"
+            type="button"
+            data-mobile-toggle
+            aria-expanded="false"
+            aria-label="Toggle navigation menu"
+          >
+            Menu
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container">
+        <div class="section-head" style="margin-bottom: 1.75rem;">
+          <div>
+            <span class="eyebrow">Live Signal Directory</span>
+            <h1 class="section-title">Signals Radar</h1>
+            <p class="lead">
+              Search emerging shifts by sector or adoption horizon. Click any card to inspect its underlying drivers and strategic implications.
+            </p>
+          </div>
+          <span class="badge badge-neutral" data-signal-count>Loading signals…</span>
+        </div>
+
+        <div class="filter-bar">
+          <input
+            class="search-input"
+            type="search"
+            placeholder="Search signals, technologies, behaviors…"
+            aria-label="Search signals"
+            data-signal-search
+          />
+          <div class="chip-group" role="group" aria-label="Filter by sector">
+            <button type="button" class="chip is-active" data-filter-sector="All">All Sectors</button>
+            <button type="button" class="chip" data-filter-sector="AI & Compute">AI &amp; Compute</button>
+            <button type="button" class="chip" data-filter-sector="Consumer Culture">Culture</button>
+            <button type="button" class="chip" data-filter-sector="Work & Commerce">Work &amp; Commerce</button>
+            <button type="button" class="chip" data-filter-sector="Climate & Grid">Climate &amp; Grid</button>
+          </div>
+        </div>
+
+        <div class="filter-bar" style="margin-top: -0.75rem;">
+          <span class="console-title">Horizon:</span>
+          <div class="chip-group" role="group" aria-label="Filter by adoption horizon">
+            <button type="button" class="chip is-active" data-filter-horizon="All">Any</button>
+            <button type="button" class="chip" data-filter-horizon="Now">Now</button>
+            <button type="button" class="chip" data-filter-horizon="6-18 Months">6–18 Months</button>
+            <button type="button" class="chip" data-filter-horizon="2-5 Years">2–5 Years</button>
+          </div>
+        </div>
+
+        <div class="grid-3" data-signals-grid></div>
+      </div>
+    </main>
+
+    <div
+      class="modal-backdrop"
+      data-signal-modal
+      aria-hidden="true"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Signal dossier details"
+    >
+      <div class="modal-panel">
+        <button type="button" class="modal-close" data-modal-close aria-label="Close dossier">✕</button>
+        <div data-modal-body></div>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-bottom" style="margin-top: 0; border-top: 0; padding-top: 0;">
+          <span>© 2026 TrendThinker. Signal clarity over headline volume.</span>
+          <a href="index.html">← Back to Overview</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
