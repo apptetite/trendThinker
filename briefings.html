@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Briefings — TrendThinker</title>
+    <meta
+      name="description"
+      content="Weekly long-form trend essays and strategic briefings from TrendThinker."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html" aria-label="TrendThinker Home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+              <path d="M3 17L9 11L13 15L21 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+              <circle cx="21" cy="7" r="2.2" fill="#d94e28" />
+            </svg>
+          </span>
+          <span>TrendThinker</span>
+        </a>
+
+        <nav class="nav-links" data-nav-links aria-label="Primary">
+          <a href="index.html">Overview</a>
+          <a href="signals.html">Signals Radar</a>
+          <a href="briefings.html" aria-current="page">Briefings</a>
+          <a href="methodology.html">Methodology</a>
+        </nav>
+
+        <div class="header-actions">
+          <a class="btn btn-outline" href="signals.html">Explore Radar</a>
+          <a class="btn btn-primary" href="index.html#subscribe">Get Briefings</a>
+          <button
+            class="mobile-toggle"
+            type="button"
+            data-mobile-toggle
+            aria-expanded="false"
+            aria-label="Toggle navigation menu"
+          >
+            Menu
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Editorial Archive</span>
+            <h1 class="section-title">Weekly Briefings</h1>
+            <p class="lead">
+              Concise, evidence-backed dispatches unpacking why an emerging signal matters now and what changes when it scales.
+            </p>
+          </div>
+          <a class="btn btn-accent" href="index.html#subscribe">Subscribe to Sunday Signal</a>
+        </div>
+
+        <div class="grid-2">
+          <article class="briefing-article" id="procurement">
+            <span class="badge badge-hot" style="width: fit-content;">Issue #48 · AI &amp; Compute</span>
+            <h3>Why Procurement Is Moving From Dashboards to Policy-Bound Agents</h3>
+            <p>
+              For the past decade, software buying tools gave finance leaders visibility into unused licenses—then left humans to send the renewal emails. A new wave of procurement agents pairs contract parsing with pre-approved pricing ceilings to handle standard SaaS renewals autonomously.
+            </p>
+            <p>
+              <strong>What to watch:</strong> Vendors publishing machine-readable pricing tiers and compliance packets so buyers' agents can evaluate them without scheduling three discovery calls.
+            </p>
+            <div class="signal-meta">
+              <span>Signal Velocity: 91/100</span>
+              <a href="signals.html">Inspect on Radar →</a>
+            </div>
+          </article>
+
+          <article class="briefing-article" id="third-places">
+            <span class="badge badge-blue" style="width: fit-content;">Issue #47 · Consumer Culture</span>
+            <h3>The Economics of Phone-Free Third Places</h3>
+            <p>
+              As algorithmic feeds saturate leisure hours, physical spaces that enforce quiet, screen-free rules are converting attention scarcity into predictable recurring membership revenue. Reading lounges, analog listening rooms, and craft studios report higher retention than open drop-in cafes.
+            </p>
+            <p>
+              <strong>What to watch:</strong> Hospitality operators bundling physical access passes with curated local events and print publications.
+            </p>
+            <div class="signal-meta">
+              <span>Signal Velocity: 79/100</span>
+              <a href="signals.html">Inspect on Radar →</a>
+            </div>
+          </article>
+
+          <article class="briefing-article" id="curtailed-compute">
+            <span class="badge badge-green" style="width: fit-content;">Issue #46 · Climate &amp; Grid</span>
+            <h3>When Compute Chases Curtailed Kilowatts</h3>
+            <p>
+              Instead of waiting four years for urban substation upgrades, batch-oriented AI training clusters are co-locating near wind and solar farms where power prices turn negative during peak generation. Automated checkpointing lets workloads pause within seconds when grid demand spikes.
+            </p>
+            <p>
+              <strong>What to watch:</strong> Utilities offering specialized flexible-load tariffs built specifically for interruptible compute campuses.
+            </p>
+            <div class="signal-meta">
+              <span>Signal Velocity: 88/100</span>
+              <a href="signals.html">Inspect on Radar →</a>
+            </div>
+          </article>
+
+          <article class="briefing-article" id="micro-batch">
+            <span class="badge badge-neutral" style="width: fit-content;">Issue #45 · Work &amp; Commerce</span>
+            <h3>Pre-Order Micro-Batch Manufacturing</h3>
+            <p>
+              Capital-efficient consumer brands are abandoning six-month seasonal inventory bets. By opening 72-hour pre-order windows linked directly to flexible regional factories, founders eliminate clearance markdowns while testing bold product variations in real time.
+            </p>
+            <p>
+              <strong>What to watch:</strong> Turnkey storefront plugins that sync batch minimums directly with on-demand textile and CNC suppliers.
+            </p>
+            <div class="signal-meta">
+              <span>Signal Velocity: 74/100</span>
+              <a href="signals.html">Inspect on Radar →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-bottom" style="margin-top: 0; border-top: 0; padding-top: 0;">
+        <span>© 2026 TrendThinker. Signal clarity over headline volume.</span>
+        <a href="index.html">← Back to Overview</a>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
